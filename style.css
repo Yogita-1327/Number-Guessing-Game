@@ -1,0 +1,64 @@
+:root {
+  --bg-top: #0f172a;
+  --bg-bottom: #1e293b;
+  --card-bg: rgba(15, 23, 42, 0.88);
+  --card-border: rgba(148, 163, 184, 0.2);
+}
+
+.game-body {
+  background: radial-gradient(circle at top, #1d4ed8 0%, transparent 45%),
+    linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+  color: #f8fafc;
+}
+
+.game-card {
+  max-width: 480px;
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--card-border) !important;
+  border-radius: 1.25rem;
+}
+
+.game-input {
+  background-color: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  color: #f8fafc;
+}
+
+.game-input:focus {
+  background-color: rgba(30, 41, 59, 0.95);
+  border-color: #38bdf8;
+  color: #f8fafc;
+  box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.2);
+}
+
+.game-input::placeholder {
+  color: #94a3b8;
+}
+
+.range-progress {
+  height: 8px;
+  background-color: rgba(148, 163, 184, 0.2);
+  border-radius: 999px;
+}
+
+.game-alert {
+  border-radius: 0.75rem;
+  font-weight: 500;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.game-alert.pop {
+  transform: scale(1.02);
+}
+
+.min-history {
+  min-height: 2rem;
+}
+
+.guess-chip {
+  font-size: 0.8rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
